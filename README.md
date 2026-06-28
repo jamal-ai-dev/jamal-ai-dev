@@ -1,16 +1,89 @@
-## Hi there 👋
+# Hi, I'm Jamal 👋
 
-<!--
-**jamal-ai-dev/jamal-ai-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BS Artificial Intelligence Student
 
-Here are some ideas to get you started:
+💻 Aspiring AI Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Passionate about Machine Learning, Deep Learning, LLMs, and Software Development.
+
+## 💫 About Me
+
+
+- 🎓 BS Artificial Intelligence Student
+- 💡 Passionate about solving real-world problems using AI
+- 🌱 Currently learning Machine Learning, Deep Learning, and LLMs
+- 💻 Love building AI and software projects
+- 🚀 Always excited to learn new technologies
+
+
+## 🔭 Currently Working On
+
+- Python Projects
+- AI Projects
+- Machine Learning
+- Git & GitHub
+- Data Structures & Algorithms
+
+## 🧠 Currently Learning
+
+- Python
+- Machine Learning
+- Deep Learning
+- Neural Networks
+- Computer Vision
+- Natural Language Processing
+- Transformers
+- Large Language Models (LLMs)
+- MLOps
+
+## 🤝 Looking to Collaborate On
+
+- Open Source Projects
+- AI Research
+- Machine Learning Projects
+- Python Applications
+
+## 💬 Ask Me About
+
+- Python
+- AI Basics
+- Machine Learning
+- GitHub
+- Programming
+
+## 💻 Tech Stack
+
+Languages
+
+- Python
+- C++
+- C#
+- JavaScript
+- SQL
+
+AI
+
+- NumPy
+- Pandas
+- Matplotlib
+- Scikit-Learn
+- TensorFlow (Learning)
+- PyTorch (Learning)
+
+Tools
+
+- Git
+- GitHub
+- VS Code
+- Visual Studio
+- Microsoft SQL Server
+
+## 🌐 Connect With Me
+
+- LinkedIn
+- Email
+
+## ⚡ Fun Fact:
+
+I enjoy building AI projects that solve real-world problems.
+
