@@ -111,15 +111,6 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=jamal-ai-dev&theme=tokyo-night" />
 </p>
 
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=jamal-ai-dev&theme=tokyonight&no-frame=true&row=1&column=6" />
-</p>
-
----
 
 ## 🌐 Connect With Me
 
